@@ -1,0 +1,64 @@
+                                       //employee
+
+
+
+
+POST http://127.0.0.1:4000/api/employee/create HTTP/1.1
+content-type: application/json
+
+{
+  "name": "Sonia De Rossi",
+  "email": "sonia@gmail.com",
+  "designation": "Developer",
+  "phoneNumber": "+39/2225439104",
+  "married": true,
+  "gender": "female"
+}
+
+
+
+
+
+
+###
+
+
+                                               
+
+GET http://127.0.0.1:4000/api/employee/all HTTP/1.1
+
+
+
+
+
+###
+GET http://127.0.0.1:4000/api/employee/648ee4e637f32225a44e4348/one HTTP/1.1
+
+
+
+
+
+###
+
+
+PUT http://127.0.0.1:4000/api/employee/648ee4e637f32225a44e4348/update HTTP/1.1
+content-type: application/json
+
+{
+  "name": "Rossi Mario",
+  "email": "rossi.mario@email.com",
+  "designation": "Manager",
+  "phoneNumber": "0039/3530858103",
+  "married": false,
+  "gender": "male"
+}
+
+
+
+
+
+
+###
+
+
+DELETE http://127.0.0.1:4000/api/employee/648eda0155c21c08c807c31c/delete HTTP/1.1
